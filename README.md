@@ -1,53 +1,35 @@
-# Corpovia — A Company in Motion
+# Corpovia
 
-Corpovia is a live multi-agent company simulation built by **Alam Sher**, AI Engineer working in Agentic AI and Generative AI.
+Corpovia is a multi agent company simulation prototype built by Alam Sher.
 
-One manager agent coordinates six department agents — Sales, Inventory, Production, Marketing, Support and CMS — through live leads, orders, support tickets, KPIs and announcement drafts with human approval.
+One manager agent coordinates six department agents for sales, inventory, production, marketing, support and finance. The simulation uses demo leads, orders, support tickets and KPI updates. Announcement drafts require human approval before anything is sent.
 
-![Corpovia live dashboard](screenshots/corpovia-dashboard.png)
+![Corpovia dashboard](screenshots/corpovia-dashboard.png)
 
 ## Screenshots
 
-| Launch Mission | Live Company | Approval & Results |
+| Launch Mission | Company Simulation | Approval and Results |
 |---|---|---|
-| ![Mission](screenshots/corpovia-1-mission.png) | ![Live](screenshots/corpovia-2-live.png) | ![Approval](screenshots/corpovia-3-approval.png) |
+| ![Mission](screenshots/corpovia-1-mission.png) | ![Simulation](screenshots/corpovia-2-live.png) | ![Approval](screenshots/corpovia-3-approval.png) |
 
 ## What it shows
 
-- **Launch Mission** — one goal, delegated by the manager agent to departments
-- **Live Company simulation** — automatic leads, orders, tickets, agent tasks and KPI updates
-- **Department Performance panel** — current work, progress and response time per department
-- **Chaos Mode and Future Slider** — stress-test and preview the company
-- **Announcement draft with human approval** — nothing sends without a person approving it
+**Launch Mission.** One goal is delegated by the manager agent to the relevant departments.
 
-## Architecture (honest note)
+**Company simulation.** Demo leads, orders, tickets, agent tasks and KPI updates move through the system.
 
-The agents coordinate in one orchestrated Python system using local reference-pattern implementations inspired by modern agent protocols:
+**Department performance.** Each department shows its current work, progress and response time.
 
-- A2A-style agent cards and delegation
-- MCP-style internal tool registry
-- AG-UI-style live event streaming to the screen
-- A2UI-style JSON mission surfaces
-- Per-department Agent Skills (`SKILL.md`) files
+**Chaos Mode and Future Slider.** Controls for stress testing the simulation and previewing possible outcomes.
 
-This is a working prototype on demo data. It is not an official SDK/spec-certified set of separate agent servers, and no real messages are sent.
+**Human approval.** Announcement drafts are reviewed by a person before sending.
 
-## Run it
+## Architecture
 
-Python 3 standard library only — no installs needed.
+The agents coordinate inside one orchestrated Python system. The implementation follows reference patterns for agent delegation, an internal tool registry, event streaming to the screen, JSON mission surfaces and per department skill files.
 
-```bash
-python3 server.py
-```
-
-Then open http://127.0.0.1:8790 in your browser.
-
-## Tests
-
-```bash
-python3 -m pytest tests/ -q
-```
+This is a working prototype on demo data. It is not a set of separate production services and it is not certified against an official agent protocol specification.
 
 ## Author
 
-Alam Sher — AI Engineer | Agentic AI, GenAI & RAG | AI Agents, LLM Apps & Automation
+Alam Sher, AI Engineer. [GitHub](https://github.com/alam-ai-engineer) · [Fiverr](https://www.fiverr.com/alamsher6252)
